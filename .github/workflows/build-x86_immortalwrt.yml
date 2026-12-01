@@ -101,6 +101,8 @@ jobs:
         # sed -i '$d' luci-theme-argon/ucode/template/themes/argon/sysauth.ut
         # 修改登陆框
         # sed -i '' '/^\.login-page \.login-form \.form-login \.cbi-button-apply {/,/}/ s/margin: 0;/margin: 0 0 30px;/' luci-theme-argon/htdocs/luci-static/argon/css/cascade.css
+
+        git clone --depth=1  https://github.com/mrjoechen/luci-theme-carbon.git
         cd ../..
         
         # 添加 openclash
